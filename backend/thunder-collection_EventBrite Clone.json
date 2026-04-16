@@ -1,0 +1,168 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "EventBrite Clone",
+    "collectionId": "3a42a1c3-e244-4966-929d-305f4f338338",
+    "dateExported": "2024-07-31T12:18:03.438Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "0c9daef8-34e7-4a45-a03b-e0d8ad99bb5e",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "register user",
+            "url": "http://127.0.0.1:5000/register",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-07-30T05:54:27.623Z",
+            "modified": "2024-07-31T11:40:11.841Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{ \n  \"id\": 13,\n  \"firstname\" : \"Kiptoo\",\n  \"lastname\": \"Kiprono\",\n  \"email\": \"kiptoo@gmail.com\",\n  \"password\": \"root\",\n  \"is_organizer\":1\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "a16f74e6-6d59-40e7-88eb-c41120511b98",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "login",
+            "url": "http://127.0.0.1:5000/login",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-07-30T06:40:24.832Z",
+            "modified": "2024-07-31T07:12:08.831Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"email\": \"kiprono@gmail.com\",\n  \"password\": \"root\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "4094ffbd-450c-4eb8-9e6c-b62a211a87cb",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "GET current_user",
+            "url": "http://127.0.0.1:5000/current_user",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2024-07-30T07:25:47.194Z",
+            "modified": "2024-07-31T11:32:10.138Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQyNTQ1MywianRpIjoiZWFkZWQ2M2EtNDY3NC00Y2Q0LTkzMmUtZWM1YWI1ZDgwYmZkIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQyNTQ1MywiY3NyZiI6ImU1NTFmYTI1LTlhOTctNDIzMy1iYTMxLWQ3M2Y4YjJkZjIzMCIsImV4cCI6MTcyMjQ2ODY1M30.jKIKkjQd0cWGKag1wqr81yQIrMK5knc5xlTnbOcbQ_w"
+            }
+        },
+        {
+            "_id": "7c514e33-48d0-4857-9d15-fc0a5266aafc",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "create event",
+            "url": "http://127.0.0.1:5000/events",
+            "method": "POST",
+            "sortNum": 60000,
+            "created": "2024-07-30T07:41:33.745Z",
+            "modified": "2024-07-31T11:07:05.372Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"title\":\"Dior Show and Spark\",\n  \"description\":\"Come experience the impact of worldwide fashion with your favourite fashionistas\",\n  \"start_date\":\"2024-08-07 08:34:48.136682\",\n  \"end_date\":\"2024-09-07 09:40:48.136682\",\n  \"location\":\"KICC, Nairobi\",\n  \"category\":\"FASHION_EVENTS\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQyMzU2MiwianRpIjoiN2FlMTQ5OGYtMzhkMi00OTI2LTk4NjMtZGY3MDViMmI2ZjI1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQyMzU2MiwiY3NyZiI6IjI3YTliOTIzLTZlNWUtNGEyYy05ZGM5LTM1MjBkYTY4MDYzZiIsImV4cCI6MTcyMjQ2Njc2Mn0.Rnaz0NytZ6U68uO70QTC3fqYeaZyk_ary2gk9CnMDOA"
+            }
+        },
+        {
+            "_id": "f68fb9c3-fc60-457b-bfc6-abce7041a6c7",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "create tickets",
+            "url": "",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2024-07-30T09:36:45.660Z",
+            "modified": "2024-07-30T09:36:45.660Z",
+            "headers": []
+        },
+        {
+            "_id": "5b40dbc0-af4c-4815-b0bd-515de730cc5d",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "get event by id",
+            "url": "http://127.0.0.1:5000/events/11",
+            "method": "GET",
+            "sortNum": 80000,
+            "created": "2024-07-31T08:12:20.012Z",
+            "modified": "2024-07-31T08:48:31.420Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQxNTY0MywianRpIjoiY2FiYmVmODctODNkMy00ZmQ0LTlhNTQtYjczNTRjNTMzNjhhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQxNTY0MywiY3NyZiI6ImQzOTY1NjI4LWQxNTYtNGVlYS05YmNjLTQ5NGY2MDBhY2U0NSIsImV4cCI6MTcyMjUwMjA0M30.F2zHLbzCv_TMsqaMkACMIduRdagZvsZMFIsUqQ8KnA4"
+            }
+        },
+        {
+            "_id": "aa619f74-6fc8-4c88-af9c-fe31eca30bbd",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "update event",
+            "url": "http://127.0.0.1:5000/events/11",
+            "method": "PUT",
+            "sortNum": 90000,
+            "created": "2024-07-31T08:49:22.652Z",
+            "modified": "2024-07-31T11:13:52.113Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"title\":\"Home ni Kenya Fashion, Clothe and Spark\",\n  \"description\":\"Come experience the impact of worldwide fashion with your favourite fashionistas\",\n  \"start_date\":\"2024-08-07 08:34:48.136682\",\n  \"end_date\":\"2024-09-07 09:40:48.136682\",\n  \"location\":\"KICC, Nairobi\",\n  \"category\":\"FASHION_EVENTS\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQyNDQxOCwianRpIjoiZjVjZmNhYTktNGM5Zi00MmNmLTg4OGQtMWY4OGQxOTRlNzk3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQyNDQxOCwiY3NyZiI6Ijc5Nzc2ZmQ0LTg5MWQtNDI3Zi04NjdhLTkxYTEzNWU5NTczMiIsImV4cCI6MTcyMjQ2NzYxOH0.8j46i3v12m9PhWs3jTUs6UbYp75n6W2WXefDUur6O_4"
+            }
+        },
+        {
+            "_id": "7cb10366-638f-4ae3-833f-1d91cf7b118d",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "Delete Event",
+            "url": "http://127.0.0.1:5000/events/17",
+            "method": "DELETE",
+            "sortNum": 100000,
+            "created": "2024-07-31T11:18:06.598Z",
+            "modified": "2024-07-31T11:18:56.292Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQyNDcyMywianRpIjoiOGRlOTVkYjQtZDUyOC00YTdhLWFhYjMtMjQzYzQzODI5YjEyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQyNDcyMywiY3NyZiI6ImJjZjhjOGY0LTJlZTQtNDIxYS04MmQ2LThhM2Q0NWUwMzlkMyIsImV4cCI6MTcyMjQ2NzkyM30.KKVBbCw9I0AT2Q9w5VzUQ9gn3qc3bZtVQq_vs-zj4OI"
+            }
+        },
+        {
+            "_id": "6b7d8407-dc27-4328-800a-b39046440634",
+            "colId": "3a42a1c3-e244-4966-929d-305f4f338338",
+            "containerId": "",
+            "name": "Add other Organizers to an event",
+            "url": "http://127.0.0.1:5000/events/13/add_organizer",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2024-07-31T11:20:04.861Z",
+            "modified": "2024-07-31T12:12:16.587Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n \"event_id\":\"16\",\n \"user_id\": \"12\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQyNzkyMywianRpIjoiYTU1NTc4MmEtMTY2ZS00YWRlLWIzYTktYzg1MzUyNjVhM2JiIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQyNzkyMywiY3NyZiI6ImI1MDIwYzkxLTAxMzgtNDc3ZC05YjljLTdlYjBlNjBiZDE1OCIsImV4cCI6MTcyMjQ3MTEyM30.R8uxcvmnCRY1cGT0EeVHS6xscIs9FZEYfpeVFhqeCZU"
+            }
+        }
+    ],
+    "ref": "F4COHcpJkWMwcQWIeZcPZVQ3u5BkY9mDvPmqNNO-aVqKV6_xOOAhU9Zc82IusytzGtxTYU8kkrfz8RvxBVhwhw"
+}

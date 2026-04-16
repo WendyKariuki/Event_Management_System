@@ -1,0 +1,412 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "event()",
+    "collectionId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+    "dateExported": "2024-08-01T08:09:45.347Z",
+    "version": "1.2",
+    "folders": [
+        {
+            "_id": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "users",
+            "containerId": "",
+            "created": "2024-08-01T06:43:53.495Z",
+            "sortNum": 10000
+        },
+        {
+            "_id": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "events",
+            "containerId": "",
+            "created": "2024-08-01T06:44:31.701Z",
+            "sortNum": 20000
+        },
+        {
+            "_id": "7263415a-c1cb-4b39-b54d-c35b23efd55b",
+            "name": "tickets",
+            "containerId": "",
+            "created": "2024-08-01T06:44:49.883Z",
+            "sortNum": 30000
+        },
+        {
+            "_id": "b07d8340-6c55-4412-9fbf-e3d8868468b2",
+            "name": "payments",
+            "containerId": "",
+            "created": "2024-08-01T06:46:26.687Z",
+            "sortNum": 40000
+        },
+        {
+            "_id": "205142a3-ddfb-4b82-aa89-de4a0244cf8d",
+            "name": "reviews",
+            "containerId": "",
+            "created": "2024-08-01T06:46:59.373Z",
+            "sortNum": 50000
+        },
+        {
+            "_id": "3b19c212-2ca1-4898-9133-4be9892ff4f9",
+            "name": "wishlist and notifications",
+            "containerId": "",
+            "created": "2024-08-01T06:47:34.006Z",
+            "sortNum": 60000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "56c20b53-bc54-4f74-8bf2-807ef5f0f998",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "7263415a-c1cb-4b39-b54d-c35b23efd55b",
+            "name": "create ticket",
+            "url": "http://127.0.0.1:5000/events/1/tickets",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-07-30T09:22:53.462Z",
+            "modified": "2024-08-01T07:21:33.815Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"ticket_type\": \"Regular\",\n  \"price\" : 3000.00\n}\n",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5Njg3MywianRpIjoiNDZlZmI2NDAtODAyMi00NjZkLTk5NTEtM2Y3N2UwNTdkM2JjIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTUsIm5iZiI6MTcyMjQ5Njg3MywiY3NyZiI6Ijc1ZjUyODMxLTAwODItNGY1NC05NmJkLTk3ZTg4NWFiMGI5OCIsImV4cCI6MTcyMjU0MDA3M30.3X3hEjfy0Wrm_tnlqSR30IClCQ-CL94NqjHDRZPTqUQ"
+            }
+        },
+        {
+            "_id": "10e03954-1b6d-4328-874d-13e147aa5937",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "b07d8340-6c55-4412-9fbf-e3d8868468b2",
+            "name": "complete payment",
+            "url": "http://127.0.0.1:5000/payments/3/complete",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-07-30T10:16:23.905Z",
+            "modified": "2024-07-31T21:36:05.092Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ2MTU0MSwianRpIjoiNjJhYjAxMjctNTk3NS00NGI3LTk2MWMtZmE1ZTEwZjZmZjMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ2MTU0MSwiY3NyZiI6IjAyZmRjNjZjLTU3NGYtNGFiZi1iZDMyLWVhOWY0Yjc1ZGExNiIsImV4cCI6MTcyMjUwNDc0MX0.HT_orITwDWX2QXfU0CpvuzdCf0t3taGv4VU7uFfJTIQ"
+            }
+        },
+        {
+            "_id": "fda0bf8e-42c4-45ee-aa9d-3842509321ed",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "205142a3-ddfb-4b82-aa89-de4a0244cf8d",
+            "name": "create a review",
+            "url": "http://127.0.0.1:5000/events/2/reviews",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-07-30T10:17:59.520Z",
+            "modified": "2024-07-31T21:33:07.814Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n\"comment\": \"Awesome event\",\n\"rating\": 5,\n\"user_id\": 10,\n\"event_id\": 2\n}\n",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ2MTU0MSwianRpIjoiNjJhYjAxMjctNTk3NS00NGI3LTk2MWMtZmE1ZTEwZjZmZjMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ2MTU0MSwiY3NyZiI6IjAyZmRjNjZjLTU3NGYtNGFiZi1iZDMyLWVhOWY0Yjc1ZGExNiIsImV4cCI6MTcyMjUwNDc0MX0.HT_orITwDWX2QXfU0CpvuzdCf0t3taGv4VU7uFfJTIQ"
+            }
+        },
+        {
+            "_id": "f6175a30-d4f8-48f4-b696-c4198898fa06",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "register user2",
+            "url": "http://127.0.0.1:5000/register",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-07-30T10:40:37.621Z",
+            "modified": "2024-08-01T06:14:39.119Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{ \n  \"id\": 12,\n  \"firstname\" : \"Brian\",\n  \"lastname\": \"Rotich\",\n  \"email\": \"brian@gmail.com\",\n  \"password\": \"root\",\n  \"is_organizer\": 1,\n  \"is_admin\": 0\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "19de8e9a-a37a-4ef2-9356-d0fdcf102a04",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "3b19c212-2ca1-4898-9133-4be9892ff4f9",
+            "name": "get all wishlist",
+            "url": "http://127.0.0.1:5000/users/1/wish_list_and_notifications",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2024-07-30T10:47:42.680Z",
+            "modified": "2024-08-01T06:23:28.211Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "56a17e60-a1e8-4631-80fb-2674283a03c9",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "login",
+            "url": "http://127.0.0.1:5000/login",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-07-30T09:13:07.681Z",
+            "modified": "2024-08-01T07:49:25.856Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"email\":\"brian@gmail.com\", \n  \"password\": \"roots\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "51105ae2-3f37-41fd-9a24-7c3ce6e62c4f",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "get all events",
+            "url": "http://127.0.0.1:5000/events",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-07-30T09:19:09.893Z",
+            "modified": "2024-08-01T06:22:04.063Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "bb9dd29f-78f3-4b0b-8d90-8a4b360638db",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "7263415a-c1cb-4b39-b54d-c35b23efd55b",
+            "name": "purchase a ticket",
+            "url": "http://127.0.0.1:5000//tickets/1/purchase",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-07-30T09:53:59.450Z",
+            "modified": "2024-08-01T07:21:52.658Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"payment_method\": \"Paypal\",\n  \"amount\": 3000.00,\n  \"user_id\": 3,\n  \"event_id\": 4,\n  \"ticket_id\": 2\n  \n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5Njg3MywianRpIjoiNDZlZmI2NDAtODAyMi00NjZkLTk5NTEtM2Y3N2UwNTdkM2JjIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTUsIm5iZiI6MTcyMjQ5Njg3MywiY3NyZiI6Ijc1ZjUyODMxLTAwODItNGY1NC05NmJkLTk3ZTg4NWFiMGI5OCIsImV4cCI6MTcyMjU0MDA3M30.3X3hEjfy0Wrm_tnlqSR30IClCQ-CL94NqjHDRZPTqUQ"
+            }
+        },
+        {
+            "_id": "d07009bd-40fc-4231-870a-d0df4bc43064",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "205142a3-ddfb-4b82-aa89-de4a0244cf8d",
+            "name": "get all reviews",
+            "url": "http://127.0.0.1:5000/events/2/reviews",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-07-30T10:22:11.822Z",
+            "modified": "2024-07-31T21:33:18.999Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ2MTU0MSwianRpIjoiNjJhYjAxMjctNTk3NS00NGI3LTk2MWMtZmE1ZTEwZjZmZjMzIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ2MTU0MSwiY3NyZiI6IjAyZmRjNjZjLTU3NGYtNGFiZi1iZDMyLWVhOWY0Yjc1ZGExNiIsImV4cCI6MTcyMjUwNDc0MX0.HT_orITwDWX2QXfU0CpvuzdCf0t3taGv4VU7uFfJTIQ"
+            }
+        },
+        {
+            "_id": "64865f9e-73a4-418a-9c00-a600291ad764",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "3b19c212-2ca1-4898-9133-4be9892ff4f9",
+            "name": "add event to wishlist",
+            "url": "http://127.0.0.1:5000/events/2/wishlist",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-07-30T10:23:14.277Z",
+            "modified": "2024-08-01T06:23:37.289Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"event_id\": 5\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "5c439108-4be3-4f66-b297-5363d2d75caf",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "7263415a-c1cb-4b39-b54d-c35b23efd55b",
+            "name": "view ticket type for an event",
+            "url": "http://127.0.0.1:5000/events/1/tickets",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2024-07-30T09:44:08.077Z",
+            "modified": "2024-08-01T07:28:09.967Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5NzI3NywianRpIjoiMWE2ZGFlNzAtMTkwMi00MWRlLTlmNzQtOGU0MWFhZWQ4MzFmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ5NzI3NywiY3NyZiI6ImE2OTQ5MTA4LTNkYjQtNDM5My04MWM1LWViNTMxNjgyMmFjZiIsImV4cCI6MTcyMjU0MDQ3N30.CzE8FMq_BmRp6h4csIGOPbZgsQVmbjwj0DIwHIoVSi8"
+            }
+        },
+        {
+            "_id": "1f7750b5-63b0-47b0-a503-41ea087bce0c",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "update profile",
+            "url": "http://127.0.0.1:5000/users/2",
+            "method": "PUT",
+            "sortNum": 30000,
+            "created": "2024-07-30T14:02:45.497Z",
+            "modified": "2024-08-01T06:57:17.560Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "\n  { \n  \"firstname\" : \"alex kip\",\n  \"lastname\": \"Kiprono\",\n  \"email\": \"alexkip@gmail.com\",\n  \"password\": \"root\",\n  \"is_organizer\": 1,\n  \"is_admin\": 0\n}\n",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "4781502a-f71b-410c-881c-b83a129feb73",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "add organizer to event",
+            "url": "http://127.0.0.1:5000/events/2/add_organizer",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2024-08-01T07:33:08.172Z",
+            "modified": "2024-08-01T07:34:07.166Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5NzYzMiwianRpIjoiZWU2NWZjOTEtYWZmOC00NTFjLTgwN2QtYTMwNzgzMDVjN2ZmIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ5NzYzMiwiY3NyZiI6Ijc2NjU2ODcyLWNmMzMtNDA1Mi1iODM0LWUwNzcxODc1NjZhYyIsImV4cCI6MTcyMjU0MDgzMn0.kfEbnx0QGRyI2vqKEpTrGb5K3wh2oSmgOGloqYdLGrQ"
+            }
+        },
+        {
+            "_id": "5612a6cf-b43a-45bd-b345-e29c6989a03f",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "delete event",
+            "url": "http://127.0.0.1:5000/events/11",
+            "method": "DELETE",
+            "sortNum": 110000,
+            "created": "2024-07-30T13:54:15.289Z",
+            "modified": "2024-08-01T06:22:47.489Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "9a40d834-8423-4915-8f3a-3959775a3a0f",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "create events",
+            "url": "http://127.0.0.1:5000/events",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2024-07-30T09:16:17.372Z",
+            "modified": "2024-08-01T06:21:57.612Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"title\": \"Tech Conference 2\",\n  \"description\": \"Google IO, Nairobi Festival\",\n  \"start_date\": \"2024-08-07T08:34:48\",\n  \"end_date\": \"2024-09-07T09:40:48\",\n  \"location\": \"iHub, Nairobi\",\n  \"category\": \"Science and Technology\"\n}\n",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "9c134c95-1c22-4b46-bb33-7dcdbaf868ec",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "get event by id",
+            "url": "http://127.0.0.1:5000/events/1",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2024-07-30T09:20:39.466Z",
+            "modified": "2024-08-01T06:22:12.381Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "1e45f034-93e8-4e41-84e1-547f4ad7e71f",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "update an event",
+            "url": "http://127.0.0.1:5000/events/12",
+            "method": "PUT",
+            "sortNum": 140000,
+            "created": "2024-07-30T11:58:22.299Z",
+            "modified": "2024-08-01T06:23:16.719Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"title\":\"Tech Conference 2\",\n  \"description\":\"Google IO, Nairobi Festival\",\n  \"start_date\":\"2024-08-07 08:34:48.136682\",\n  \"end_date\":\"2024-09-07 09:40:48.136682\",\n  \"location\":\"iHub, Nairobi\",\n  \"category\":\"Technology Event\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5MzMwNSwianRpIjoiYjVjOTJhNTUtNDMwMi00YWQ3LWE1N2ItNGRkMDE3YjRmZjE4IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTQsIm5iZiI6MTcyMjQ5MzMwNSwiY3NyZiI6IjYwNTdiMWU4LWYxY2YtNGZlZS1iN2M2LWZjNTU3ZGFkNDMxZiIsImV4cCI6MTcyMjUzNjUwNX0.ATvmOg3Hbf6dfs25oBzsKEFJdxLXDOjKEM2qecLrxh0"
+            }
+        },
+        {
+            "_id": "70405403-7de8-498c-91c1-bb781c65f4b1",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "17861666-8021-4ff7-9547-a54ddbdeedba",
+            "name": "cancel event",
+            "url": "http://127.0.0.1:5000/events/2/cancel",
+            "method": "POST",
+            "sortNum": 150000,
+            "created": "2024-08-01T07:30:22.096Z",
+            "modified": "2024-08-01T07:32:38.566Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5NzUxMiwianRpIjoiNmIzYjY5NGQtMDljNS00Njk3LWIxNDktNDdkNGJjMDJhMWVjIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ5NzUxMiwiY3NyZiI6ImQxODJkN2JjLWFkYWEtNGQxZS1hZjI2LTY2MzExNDQwNDZjOSIsImV4cCI6MTcyMjU0MDcxMn0.EY0xj5uh_3m-5EAm3Su6pTQCyo1y0GiOqAnYxgZ0vn8"
+            }
+        },
+        {
+            "_id": "6b5cad7f-3b0d-49ba-bdcd-cf370975cc1d",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "get current user",
+            "url": "http://127.0.0.1:5000/current_user",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2024-08-01T07:36:43.890Z",
+            "modified": "2024-08-01T07:37:59.203Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTcyMjQ5NzgzMywianRpIjoiZmRiZWFiOGUtNmUxNC00YjQzLTg1MDItNzEyYzhiNWY1YTY0IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6MTEsIm5iZiI6MTcyMjQ5NzgzMywiY3NyZiI6Ijg5ZjBjMzljLWEyYzAtNDVhNi1hMDJiLTUzMDhjNTNhZTA3ZCIsImV4cCI6MTcyMjU0MTAzM30.7USN_1Kt2wyO25057nIfWI5C__IL-MBkfqYE6cZpMZs"
+            }
+        },
+        {
+            "_id": "7d9c94bd-84e4-4867-bff6-00dc6e250ade",
+            "colId": "99ef51b2-a0f3-4603-b316-c869f5907dc7",
+            "containerId": "f72d1ce3-f436-4650-b7f0-f29fb4a1bc87",
+            "name": "reset paaword",
+            "url": "http://127.0.0.1:5000/reset_password",
+            "method": "POST",
+            "sortNum": 180000,
+            "created": "2024-08-01T07:40:48.132Z",
+            "modified": "2024-08-01T07:44:08.172Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"email\":\"brian@gmail.com\", \n  \"password\": \"roots\"\n}",
+                "form": []
+            }
+        }
+    ],
+    "ref": "XuwCb5rMWAgDsjoGw65hhBahyThn682qxo06jO3XSCJAIs6wzcuzoB-uwtfqj_VJGMFuvQf_SErC3_oEwOF9WA"
+}

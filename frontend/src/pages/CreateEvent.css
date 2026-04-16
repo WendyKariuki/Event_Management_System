@@ -1,0 +1,98 @@
+.create-main-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #f5f5f5;
+    background-image: url('https://images.pexels.com/photos/399610/pexels-photo-399610.jpeg?auto=compress&cs=tinysrgb&w=600'); /* Add your background image here */
+    background-size: cover; /* Ensures the image covers the section */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents image repetition */
+}
+
+.create-headers {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff; /* Adjust text color for better readability on a dark background */
+}
+
+.create-headers h1 {
+    font-size: 2.5rem;
+    color: #fff; /* White color for text */
+}
+
+.create-headers p {
+    color: #eee; /* Light grey for better contrast */
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+.create-form-container {
+    background: rgba(255, 255, 255, 0.9); /* White background with slight transparency */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.create-event-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.create-form-left, .create-form-right {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-text-input, .form-text-select {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #333;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-text-select {
+    background-color: #f9f9f9;
+}
+
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-checkbox input {
+    margin-right: 8px;
+}
+
+.event-create-submit-button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+}
+
+.event-create-submit-button:hover {
+    background-color: #0056b3;
+}
+
+.submit-errors {
+    margin-top: 20px;
+    color: #d9534f;
+    font-size: 0.875rem;
+}

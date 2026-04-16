@@ -1,0 +1,137 @@
+.login-page {
+  height: 95vh;
+  justify-content: space-between;
+  display: flex;
+  overflow: auto;
+}
+
+.login-left {
+  width: 60%;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
+  align-items: center;
+  margin-bottom: 130px;
+  padding: 100px;
+  display: flex;
+}
+
+.signup-left {
+  width: 60%;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
+  align-items: center;
+  display: flex;
+  padding: 100px;
+}
+
+.left-content {
+  width: 40%;
+}
+
+.login-headers {
+  padding-top: 30px;
+}
+
+.login-logo {
+  color: #f05537;
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.login-heading {
+  margin-bottom: 70px;
+  font-size: 70px;
+}
+
+.signup-heading {
+  margin-bottom: 20px;
+  font-size: 70px;
+}
+
+.image-upload{
+  margin-top: 5px;
+}
+
+.login-form-container {
+  justify-content: center;
+}
+
+.login-form {
+  grid-row-gap: 16px;
+  flex-direction: column;
+  display: flex;
+  width: 100%;
+}
+
+.form-input {
+  height: 50px;
+  color: #333;
+  vertical-align: middle;
+  border: 1px solid #ccc;
+  line-height: 1.4;
+  font-size: 16px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+.form-input::placeholder {
+  font-size: 12px;
+  position: relative;
+  bottom: 10px;
+}
+
+
+.form-input:focus::placeholder {
+color: transparent;
+}
+
+.login-buttons {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-self: stretch;
+}
+
+.form-submit-button {
+  width: 45%;
+  height: 50px;
+  background-color: #f05537;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup-submit-button {
+  width: 100%;
+  height: 50px;
+  background-color: #f05537;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+.submit-errors {
+  color: red;
+  font-size: 16px;
+  align-self: stretch;
+
+}
+
+.login-right {
+  width: 60%;
+  background-image: url(https://cdn.evbstatic.com/s3-build/perm_001/8aa0b4/django/images/login/lateral-image-3-hd.jpg);
+  background-position: 0;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.signup-right {
+  width: 60%;
+  background-image: url(https://cdn.evbstatic.com/s3-build/perm_001/0fff4c/django/images/login/lateral-image-2-hd.jpg);
+  background-position: 0;
+  background-size: cover;
+  overflow: hidden;
+}
